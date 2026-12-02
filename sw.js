@@ -1,6 +1,6 @@
 // Service worker des Épreuves du Soir : tout est mis en cache pour un usage 100 % hors ligne.
 // Incrémenter VERSION à chaque modification des fichiers.
-const VERSION = 'epreuves-du-soir-v2';
+const VERSION = 'epreuves-du-soir-v3';
 const FICHIERS = [
   './',
   'index.html',
@@ -12,7 +12,13 @@ const FICHIERS = [
   'fonts/andika-700-ext.woff2',
   'fonts/cinzel.woff2',
   'fonts/cinzel-ext.woff2',
+  'apple-touch-icon.png',
+  'apple-touch-icon-precomposed.png',
   'icons/apple-touch-icon.png',
+  'icons/apple-touch-icon-120.png',
+  'icons/apple-touch-icon-152.png',
+  'icons/apple-touch-icon-167.png',
+  'icons/apple-touch-icon-180.png',
   'icons/icon-192.png',
   'icons/icon-512.png',
   'icons/icon-maskable-512.png',
